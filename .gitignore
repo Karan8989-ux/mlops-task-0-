@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+run.log
+run.xlsx.log
+metrics.json
+metrics.xlsx.json
